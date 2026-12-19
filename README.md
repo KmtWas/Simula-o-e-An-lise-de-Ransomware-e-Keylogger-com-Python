@@ -8,6 +8,11 @@ Durante este desafio, estudei o funcionamento de dois tipos de malware bastante 
 
 Ao longo das aulas, tive contato com bibliotecas e conceitos de programação que permitem compreender melhor o funcionamento dessas ameaças, além de observar a importância das medidas de prevenção e proteção.
 
+<img width="862" height="665" alt="image" src="https://github.com/user-attachments/assets/37ce858e-1c70-4530-b853-6520e19262bb" />
+<img width="831" height="633" alt="image" src="https://github.com/user-attachments/assets/1a801938-2ef8-431c-b208-97af6f24c1f8" />
+<img width="644" height="410" alt="image" src="https://github.com/user-attachments/assets/8238e2e9-3af7-4ba8-9168-709edbfe1d74" />
+
+
 2. Ransomware
 
 Aprendi que o Ransomware é um tipo de malware que utiliza criptografia para impedir o acesso da vítima aos próprios arquivos. Normalmente, os criminosos exigem um pagamento para fornecer uma possível forma de recuperação dos dados.
@@ -79,3 +84,6 @@ Mesmo sendo simulações educacionais, os exemplos demonstram como ferramentas r
 Meu principal aprendizado foi compreender que a Segurança da Informação não depende apenas de ferramentas de proteção, mas também do conhecimento técnico, da prevenção e da capacidade de identificar comportamentos suspeitos.
 
 Pretendo continuar aprofundando meus conhecimentos em Python, análise de malware e segurança defensiva, buscando desenvolver habilidades práticas para atuar na área de Cibersegurança.
+
+
+
