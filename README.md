@@ -11,6 +11,7 @@ Ao longo das aulas, tive contato com bibliotecas e conceitos de programação qu
 <img width="862" height="665" alt="image" src="https://github.com/user-attachments/assets/37ce858e-1c70-4530-b853-6520e19262bb" />
 <img width="831" height="633" alt="image" src="https://github.com/user-attachments/assets/1a801938-2ef8-431c-b208-97af6f24c1f8" />
 <img width="644" height="410" alt="image" src="https://github.com/user-attachments/assets/8238e2e9-3af7-4ba8-9168-709edbfe1d74" />
+<img width="573" height="72" alt="image" src="https://github.com/user-attachments/assets/9fd9b903-da10-416b-808e-314ab35768fb" />
 
 
 2. Ransomware
